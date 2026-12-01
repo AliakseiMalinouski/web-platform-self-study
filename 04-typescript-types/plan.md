@@ -2,24 +2,29 @@
 
 На работе TypeScript проверяет модели и контракты. Здесь система типов как язык, на котором проектируют API и читают чужой, в том числе сгенерированный, тип.
 
+У каждого пункта одна пометка:
+
+- 🛠️ можно применить в реальном проекте
+- 🧪 стоит отработать отдельно, вне реального проекта
+
 ## Что выучить
 
-- [ ] Сужение: `typeof`, `in`, предикаты, discriminated unions, exhaustiveness через `never`.
-- [ ] Generics: зачем параметр, где вывод ломается и тип становится `unknown` или `any`.
-- [ ] Conditional types и distributive conditional types. Когда голый `T extends ...` разъезжается по union.
-- [ ] `infer`: достать тип из функции, промиса, массива, шаблонной строки.
-- [ ] Mapped types: `keyof`, модификаторы `?` и `readonly`, переименование ключей.
-- [ ] Template literal types.
-- [ ] `satisfies`: проверить форму и не размыть литералы.
-- [ ] Variance на практическом уровне: почему callback принимает более широкий аргумент, и что меняют аннотации `in` / `out`.
-- [ ] Дыры, через которые сгенерированный код проходит `tsc`: индексная сигнатура, `any` в дженерике, утверждение `as`.
+- [ ] 🛠️ Сужение: `typeof`, `in`, предикаты, discriminated unions, exhaustiveness через `never`.
+- [ ] 🛠️ Generics: зачем параметр, где вывод ломается и тип становится `unknown` или `any`.
+- [ ] 🛠️ Conditional types и distributive conditional types. Когда голый `T extends ...` разъезжается по union.
+- [ ] 🛠️ `infer`: достать тип из функции, промиса, массива, шаблонной строки.
+- [ ] 🛠️ Mapped types: `keyof`, модификаторы `?` и `readonly`, переименование ключей.
+- [ ] 🛠️ Template literal types.
+- [ ] 🛠️ `satisfies`: проверить форму и не размыть литералы.
+- [ ] 🛠️ Variance на практическом уровне: почему callback принимает более широкий аргумент, и что меняют аннотации `in` / `out`.
+- [ ] 🛠️ Дыры, через которые сгенерированный код проходит `tsc`: индексная сигнатура, `any` в дженерике, утверждение `as`.
 
 ## Что попрактиковать
 
-- [ ] [type-challenges](https://github.com/type-challenges/type-challenges): 20 задач уровня medium. Каждую, которую решил, уметь объяснить вслух. Решение без объяснения не считается.
-- [ ] 5 задач уровня hard из того же репозитория. Если задача не идёт час, смотреть разбор и переписывать своим типом, а не копировать.
-- [ ] Параллельно, если удобнее курсом, чем задачами: упражнения из [type-transformations-workshop](https://github.com/total-typescript/type-transformations-workshop) и [advanced-patterns-workshop](https://github.com/total-typescript/advanced-patterns-workshop).
-- [ ] В `practice/` маленький API combobox без UI: пропсы, где нет `onSelect` — ошибка компиляции, произвольный лишний `aria-*` не проходит, а известный набор (`aria-expanded`, `aria-controls`) проходит. Тип лежит рядом с коротким комментарием, какую дыру он закрывает.
+- [ ] 🧪 [type-challenges](https://github.com/type-challenges/type-challenges): 20 задач уровня medium. Каждую, которую решил, уметь объяснить вслух. Решение без объяснения не считается.
+- [ ] 🧪 5 задач уровня hard из того же репозитория. Если задача не идёт час, смотреть разбор и переписывать своим типом, а не копировать.
+- [ ] 🧪 Параллельно, если удобнее курсом, чем задачами: упражнения из [type-transformations-workshop](https://github.com/total-typescript/type-transformations-workshop) и [advanced-patterns-workshop](https://github.com/total-typescript/advanced-patterns-workshop).
+- [ ] 🧪 В `practice/` маленький API combobox без UI: пропсы, где нет `onSelect` — ошибка компиляции, произвольный лишний `aria-*` не проходит, а известный набор (`aria-expanded`, `aria-controls`) проходит. Тип лежит рядом с коротким комментарием, какую дыру он закрывает.
 
 ## Материалы
 

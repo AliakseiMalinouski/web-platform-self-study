@@ -2,31 +2,36 @@
 
 Стили в ежедневной работе — это SCSS modules и чужой UI-kit. Здесь CSS и HTML последних лет как собственная платформа: каскад, слои, нативные виджеты и привязка оверлеев.
 
+У каждого пункта одна пометка:
+
+- 🛠️ можно применить в реальном проекте
+- 🧪 стоит отработать отдельно, вне реального проекта
+
 ## Что выучить
 
-- [ ] Каскад: origin, importance, specificity, порядок в файле. Почему слой важнее специфичности.
-- [ ] `@layer`: порядок слоёв, что неслоистые стили бьют слои, как `!important` переворачивает порядок.
-- [ ] `@scope` и scoping proximity: чем область видимости отличается от специфичности.
-- [ ] Custom properties: наследование, где их задавать, как через них гонять тему без JS-флага.
-- [ ] Container queries: size query, `container-type`, чем это отличается от `@media`.
-- [ ] `:has()` и subgrid на уровне «когда раскладка больше не нуждается во обёртке».
-- [ ] Stacking context и containing block: какие свойства (`opacity`, `transform`, `filter`, `position`) создают новый контекст и прячут dropdown.
-- [ ] Popover API: `popover`, `popovertarget`, top layer, light dismiss.
-- [ ] `<dialog>` и Invoker Commands: `command` / `commandfor`, `showModal`, top layer.
-- [ ] CSS anchor positioning: неявный якорь у popover, `position-area`, fallback через `position-try`.
-- [ ] View Transitions для смены состояния на той же странице и `prefers-reduced-motion`.
-- [ ] Scroll-driven animations: анимация от скролла, а не от `setInterval`.
+- [ ] 🛠️ Каскад: origin, importance, specificity, порядок в файле. Почему слой важнее специфичности.
+- [ ] 🧪 `@layer`: порядок слоёв, что неслоистые стили бьют слои, как `!important` переворачивает порядок.
+- [ ] 🧪 `@scope` и scoping proximity: чем область видимости отличается от специфичности.
+- [ ] 🛠️ Custom properties: наследование, где их задавать, как через них гонять тему без JS-флага.
+- [ ] 🛠️ Container queries: size query, `container-type`, чем это отличается от `@media`.
+- [ ] 🛠️ `:has()` и subgrid на уровне «когда раскладка больше не нуждается во обёртке».
+- [ ] 🛠️ Stacking context и containing block: какие свойства (`opacity`, `transform`, `filter`, `position`) создают новый контекст и прячут dropdown.
+- [ ] 🛠️ Popover API: `popover`, `popovertarget`, top layer, light dismiss.
+- [ ] 🛠️ `<dialog>` и Invoker Commands: `command` / `commandfor`, `showModal`, top layer.
+- [ ] 🛠️ CSS anchor positioning: неявный якорь у popover, `position-area`, fallback через `position-try`.
+- [ ] 🛠️ View Transitions для смены состояния на той же странице и `prefers-reduced-motion`.
+- [ ] 🧪 Scroll-driven animations: анимация от скролла, а не от `setInterval`.
 
 ## Что попрактиковать
 
-Отдельная страница в `practice/`, без UI-kit и без Effector. React допустим только как тонкая оболочка.
+Отдельная страница в `practice/`, без UI-kit и без стейт-менеджера. React допустим только как тонкая оболочка.
 
-- [ ] Три слоя `@layer` (reset, components, utilities). Компонент с высокой специфичностью проигрывает слою utilities. Короткий комментарий в CSS, почему так.
-- [ ] Карточка, которая перестраивается по ширине своего контейнера, а не вьюпорта.
-- [ ] `<dialog>`, открытый и закрытый через invoker commands, с затемнением страницы.
-- [ ] Popover, привязанный к кнопке через anchor positioning. Стрелка или отступ остаются верными, если поповер переворачивается fallback-ом.
-- [ ] Два экрана на одной странице с переходом через View Transition. При `prefers-reduced-motion: reduce` переход выключен.
-- [ ] Намеренно сломать stacking: popover под диалогом или под `overflow` предка. Починить и записать в `practice/notes.md` одну причину.
+- [ ] 🧪 Три слоя `@layer` (reset, components, utilities). Компонент с высокой специфичностью проигрывает слою utilities. Короткий комментарий в CSS, почему так.
+- [ ] 🛠️ Карточка, которая перестраивается по ширине своего контейнера, а не вьюпорта.
+- [ ] 🧪 `<dialog>`, открытый и закрытый через invoker commands, с затемнением страницы.
+- [ ] 🛠️ Popover, привязанный к кнопке через anchor positioning. Стрелка или отступ остаются верными, если поповер переворачивается fallback-ом.
+- [ ] 🛠️ Два экрана на одной странице с переходом через View Transition. При `prefers-reduced-motion: reduce` переход выключен.
+- [ ] 🧪 Намеренно сломать stacking: popover под диалогом или под `overflow` предка. Починить и записать в `practice/notes.md` одну причину.
 
 ## Материалы
 
